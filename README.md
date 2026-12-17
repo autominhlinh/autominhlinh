@@ -1,21 +1,28 @@
-# Hi, I'm @autominhlinh
+[![AutoMinhLinh — Before you ship. Check the tags. Test the links.](./before-you-ship.svg)](https://autominhlinh.github.io/web-growth-guard/check/)
 
-I build tools for people who ship multilingual websites and run online communities. I like checks you can reproduce on your own machine.
+I build tools for the last check before a website goes live or a QR code goes to print. My projects work with local files and include examples in English and Vietnamese.
 
-### Catch a search regression before a release
+## [Web Growth Guard](https://github.com/autominhlinh/web-growth-guard)
 
-[**Web Growth Guard**](https://github.com/autominhlinh/web-growth-guard) compares a candidate HTML export with a reviewed baseline. It can flag an unexpected `noindex`, a changed canonical or a missing language link. Run it on Linux with Python 3.11 or newer.
+A translation can look perfect and still tell search engines to index the wrong page. Compare two HTML exports to spot an unexpected `noindex`, a canonical pointing to another language or a missing return link.
 
-[Two-minute demo](https://github.com/autominhlinh/web-growth-guard/blob/v0.7.0/docs/quickstart.md) · [Hướng dẫn tiếng Việt](https://github.com/autominhlinh/web-growth-guard/blob/v0.7.0/docs/quickstart-vi.md) · [PyPI](https://pypi.org/project/web-growth-guard/)
+**[Check HTML in your browser](https://autominhlinh.github.io/web-growth-guard/check/)** · [Watch a repair](https://autominhlinh.github.io/web-growth-guard/) · [Hướng dẫn tiếng Việt](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/quickstart-vi.md)
 
-### Make a Telegram link you can check before printing
+| For your workflow | Start here |
+| --- | --- |
+| Linux · Python 3.11+ | [Install from PyPI](https://pypi.org/project/web-growth-guard/) · [Run six examples](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/agent-workflows.md#run-the-six-cases) |
+| GitHub Actions | [Check a pull request](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/manifest-and-ci.md) · [View CI runs](https://github.com/autominhlinh/web-growth-guard/actions/workflows/tests.yml) |
+| Local MCP preview | [Reproduce a missing language link](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/mcp-return-link.md) |
+| Multilingual releases | [Read the internal pilot](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/multilingual-pilot.md) · [Optional maintainer review](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/template-review.md) |
 
-[**Telegram Link Toolkit**](https://github.com/autominhlinh/telegram-link-toolkit) turns a public handle, post, bot start label or share URL into a QR code in your browser. The English and Vietnamese interface runs offline.
+## [Telegram Link Toolkit](https://github.com/autominhlinh/telegram-link-toolkit)
 
-[Download the toolkit](https://github.com/autominhlinh/telegram-link-toolkit/archive/refs/heads/main.zip) · [Hướng dẫn tiếng Việt](https://github.com/autominhlinh/telegram-link-toolkit/blob/main/README.vi.md)
+Turn a public handle, post, bot start label or share URL into a QR code offline. Check the destination on a phone before printing.
 
-### Around the web
+**[Download the toolkit](https://github.com/autominhlinh/telegram-link-toolkit/archive/refs/heads/main.zip)** · [Hướng dẫn tiếng Việt](https://github.com/autominhlinh/telegram-link-toolkit/blob/main/README.vi.md)
 
-I also work on [TgramLink](https://tgramlink.com/), a multilingual directory for discovering Telegram communities. The toolkit works independently of the directory.
+I also work on [TgramLink](https://tgramlink.com/), a multilingual directory for discovering Telegram communities. The toolkit works independently.
 
-If a tool gives an unexpected result, open an issue in its repository with a small, fictional example. Please leave out real invitations, customer data and access tokens.
+### Found a surprising result?
+
+[Share a small reproduction](https://github.com/autominhlinh/web-growth-guard/issues/1) with the version, expected behavior and what happened. Use fictional examples and leave out real invitations, private URLs and customer data.

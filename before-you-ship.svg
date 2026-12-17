@@ -1,0 +1,21 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 315" width="1080" height="315" role="img" aria-labelledby="t">
+<title id="t">AutoMinhLinh · Open-source tools for multilingual websites</title>
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.4" fill="#335572"/></pattern>
+ <linearGradient id="sea" x2="1" y2=".6"><stop stop-color="#102942"/><stop offset="1" stop-color="#143f5b"/></linearGradient>
+ <g id="page"><rect width="145" height="104" rx="12" fill="#f4faff"/><path d="M0 26h145" stroke="#b0cddd" stroke-width="2"/><path d="M17 14h1m10 0h1m10 0h1" stroke="#4080aa" stroke-width="6" stroke-linecap="round"/><path d="M18 50h72M18 68h105M18 84h56" stroke="#a9c6dc" stroke-width="7" stroke-linecap="round"/></g>
+</defs>
+<rect width="1080" height="315" rx="24" fill="url(#sea)"/>
+<rect x="540" width="530" height="312" fill="url(#grid)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<path d="M51 58h39M51 69h25M51 80h14" stroke="#78efcc" stroke-width="6" stroke-linecap="round"/>
+<text x="112" y="77" fill="#abf4df" font-weight="600" font-size="25">AutoMinhLinh</text>
+<text x="45" y="161" font-weight="700" font-size="58" letter-spacing="-2" fill="white">Before you ship.</text>
+<text x="49" y="218" font-size="27" fill="#e2f1ff">Check the tags. Test the links.</text>
+<text x="49" y="258" font-size="23" fill="#a9cfe6">Open source for multilingual sites</text>
+<path d="M700 91H876Q934 91 934 149M940 136l-6 13-11-10M920 228H710Q652 228 652 172M644 185l8-13 9 12" stroke="#77e5c5" fill="none" stroke-width="4" stroke-linejoin="round"/>
+<use xlink:href="#page" x="578" y="42"/><use xlink:href="#page" x="862" y="172"/>
+<g font-size="18" font-weight="700" fill="#143f5b"><text x="669" y="60">EN</text><text x="955" y="190">VI</text></g>
+<path d="m792 87 54 19v38q0 53-54 80-54-27-54-80v-38Z" fill="#60e6c1" stroke="#143f5b" stroke-width="7"/>
+<path d="m766 149 19 19 34-40" fill="none" stroke="#123751" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+</g></svg>
