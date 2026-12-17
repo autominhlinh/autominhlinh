@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640" role="img" aria-label="AutoMinhLinh">
+<defs><linearGradient id="o" x2=".75" y2="1"><stop stop-color="#174868"/><stop offset="1" stop-color="#071e36"/></linearGradient><linearGradient id="t" x2="0" y2="1"><stop stop-color="#90ffe4"/><stop offset="1" stop-color="#2ec9ab"/></linearGradient></defs>
+<path fill="url(#o)" d="M0 0H640V640H0Z"/>
+<path d="M320 88 520 161V289C520 402 452 489 320 554 188 489 120 402 120 289V161Z" fill="url(#t)"/>
+<path d="M320 143 469 197V287C469 376 417 445 320 496 223 445 171 376 171 287V197Z" fill="#10324e"/>
+<path d="m207 360 88-152q10-17 20 0l31 54-38 45-4-8-43 74Z" fill="#ecffff"/>
+<path d="m270 359 48 49 116-148" fill="none" stroke="#64f3cf" stroke-width="43" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

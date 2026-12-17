@@ -6,14 +6,20 @@ I build tools for the last check before a website goes live or a QR code goes to
 
 A translation can look perfect and still tell search engines to index the wrong page. Compare two HTML exports to spot an unexpected `noindex`, a canonical pointing to another language or a missing return link.
 
-**[Check HTML in your browser](https://autominhlinh.github.io/web-growth-guard/check/)** · [Watch a repair](https://autominhlinh.github.io/web-growth-guard/) · [Hướng dẫn tiếng Việt](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/quickstart-vi.md)
+**[Check HTML in your browser](https://autominhlinh.github.io/web-growth-guard/check/)** · [Replay a repair](https://autominhlinh.github.io/web-growth-guard/) · [Hướng dẫn tiếng Việt](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/quickstart-vi.md)
 
 | For your workflow | Start here |
 | --- | --- |
 | Linux · Python 3.11+ | [Install from PyPI](https://pypi.org/project/web-growth-guard/) · [Run six examples](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/agent-workflows.md#run-the-six-cases) |
 | GitHub Actions | [Check a pull request](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/manifest-and-ci.md) · [View CI runs](https://github.com/autominhlinh/web-growth-guard/actions/workflows/tests.yml) |
-| Local MCP preview | [Reproduce a missing language link](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/mcp-return-link.md) |
+| Local MCP preview | [Run the isolated container](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/container.md) · [Reproduce a missing language link](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/mcp-return-link.md) |
 | Multilingual releases | [Read the internal pilot](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/multilingual-pilot.md) · [Optional maintainer review](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/template-review.md) |
+
+### Field guides
+
+- [Fix a missing hreflang return link](https://autominhlinh.github.io/web-growth-guard/hreflang/) when two translations stop pointing to each other.
+- [Resolve conflicting canonical tags](https://autominhlinh.github.io/web-growth-guard/canonical/) when a plugin and a theme disagree.
+- [Trace an unexpected noindex](https://autominhlinh.github.io/web-growth-guard/noindex/) after a staging build.
 
 ## [Telegram Link Toolkit](https://github.com/autominhlinh/telegram-link-toolkit)
 
