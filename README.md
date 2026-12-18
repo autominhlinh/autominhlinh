@@ -14,7 +14,7 @@ A translation can look perfect and still tell search engines to index the wrong 
 | Linux · Python 3.11+ | [Install from PyPI](https://pypi.org/project/web-growth-guard/) · [Run six examples](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/agent-workflows.md#run-the-six-cases) |
 | GitHub Actions | [Check a pull request](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/manifest-and-ci.md) · [View CI runs](https://github.com/autominhlinh/web-growth-guard/actions/workflows/tests.yml) |
 | Local MCP preview | [Run the isolated container](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/container.md) · [Reproduce a missing language link](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/mcp-return-link.md) |
-| Multilingual releases | [Read the internal pilot](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/multilingual-pilot.md) · [Optional maintainer review](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/template-review.md) |
+| Multilingual releases | [Read the internal pilot](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/multilingual-pilot.md) · [Free bilingual check and PDF](https://autominhlinh.github.io/web-growth-guard/review/) |
 
 ### Field guides
 
