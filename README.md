@@ -10,6 +10,7 @@ A translation can look perfect and still tell search engines to index the wrong 
 
 | For your workflow | Start here |
 | --- | --- |
+| Editing HTML in VS Code | [Install Web Growth Guard](https://marketplace.visualstudio.com/items?itemName=autominhlinh.web-growth-guard) · [Try the WordPress and hreflang walkthrough](https://autominhlinh.github.io/web-growth-guard-vscode/guides/wordpress-seo-checks/) · [Tiếng Việt](https://autominhlinh.github.io/web-growth-guard-vscode/vi/) |
 | Before publishing | [Test a crawler path](https://autominhlinh.github.io/web-growth-guard/robots/) · [Clean a sitemap](https://autominhlinh.github.io/web-growth-guard/sitemap/) · [Draft JSON-LD](https://autominhlinh.github.io/web-growth-guard/schema/) |
 | Search results | [Preview a snippet](https://autominhlinh.github.io/web-growth-guard/snippet/) · [All nine free tools](https://autominhlinh.github.io/web-growth-guard/#tools) · [Tiếng Việt](https://autominhlinh.github.io/web-growth-guard/vi/#tools) |
 | Client SEO reports | [Watch the 25-second Page Check preview](https://autominhlinh.github.io/web-growth-guard/chrome/#demo) · [View a fictional agency PDF](https://autominhlinh.github.io/web-growth-guard/chrome/agency-en.pdf) |
