@@ -10,6 +10,8 @@ A translation can look perfect and still tell search engines to index the wrong 
 
 | For your workflow | Start here |
 | --- | --- |
+| Before publishing | [Test a crawler path](https://autominhlinh.github.io/web-growth-guard/robots/) · [Clean a sitemap](https://autominhlinh.github.io/web-growth-guard/sitemap/) · [Draft JSON-LD](https://autominhlinh.github.io/web-growth-guard/schema/) |
+| Search results | [Preview a snippet](https://autominhlinh.github.io/web-growth-guard/snippet/) · [All nine free tools](https://autominhlinh.github.io/web-growth-guard/#tools) · [Tiếng Việt](https://autominhlinh.github.io/web-growth-guard/vi/#tools) |
 | Client SEO reports | [Watch the 25-second Page Check preview](https://autominhlinh.github.io/web-growth-guard/chrome/#demo) · [View a fictional agency PDF](https://autominhlinh.github.io/web-growth-guard/chrome/agency-en.pdf) |
 | Linux · Python 3.11+ | [Install from PyPI](https://pypi.org/project/web-growth-guard/) · [Run six examples](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/agent-workflows.md#run-the-six-cases) |
 | GitHub Actions | [Check a pull request](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/manifest-and-ci.md) · [View CI runs](https://github.com/autominhlinh/web-growth-guard/actions/workflows/tests.yml) |
