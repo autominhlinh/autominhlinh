@@ -1,39 +1,27 @@
-[![AutoMinhLinh — Before you ship. Check the tags. Test the links.](./before-you-ship.svg)](https://autominhlinh.github.io/web-growth-guard/check/)
+# AutoMinhLinh
 
-I build tools for the last check before a website goes live or a QR code goes to print. My projects work with local files and include examples in English and Vietnamese.
+I build open-source tools for people who ship websites with coding agents. Three small changes can be surprisingly easy to miss.
 
-## [Web Growth Guard](https://github.com/autominhlinh/web-growth-guard)
+### [CartParity](https://github.com/autominhlinh/cartparity) · The total still says $13
 
-A translation can look perfect and still tell search engines to index the wrong page. Compare two HTML exports to spot an unexpected `noindex`, a canonical pointing to another language or a missing return link.
+A shopping agent adds a $5 fee and applies a $5 discount. The total looks right. [Compare the two quotes](https://autominhlinh.github.io/cartparity/) and choose **Hidden by a discount** to see what changed.
 
-**[Check HTML in your browser](https://autominhlinh.github.io/web-growth-guard/check/)** · [Replay a repair](https://autominhlinh.github.io/web-growth-guard/) · [Hướng dẫn tiếng Việt](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/quickstart-vi.md)
+[Practice in a fictional store](https://autominhlinh.github.io/cartparity/storefront.html) · [Test an agent locally](https://github.com/autominhlinh/cartparity/blob/main/STORE.md)
 
-| For your workflow | Start here |
-| --- | --- |
-| Editing HTML in VS Code | [Install Web Growth Guard](https://marketplace.visualstudio.com/items?itemName=autominhlinh.web-growth-guard) · [Try the WordPress and hreflang walkthrough](https://autominhlinh.github.io/web-growth-guard-vscode/guides/wordpress-seo-checks/) · [Tiếng Việt](https://autominhlinh.github.io/web-growth-guard-vscode/vi/) |
-| Before publishing | [Test a crawler path](https://autominhlinh.github.io/web-growth-guard/robots/) · [Clean a sitemap](https://autominhlinh.github.io/web-growth-guard/sitemap/) · [Draft JSON-LD](https://autominhlinh.github.io/web-growth-guard/schema/) |
-| Search results | [Preview a snippet](https://autominhlinh.github.io/web-growth-guard/snippet/) · [All nine free tools](https://autominhlinh.github.io/web-growth-guard/#tools) · [Tiếng Việt](https://autominhlinh.github.io/web-growth-guard/vi/#tools) |
-| Client SEO reports | [Watch the 25-second Page Check preview](https://autominhlinh.github.io/web-growth-guard/chrome/#demo) · [View a fictional agency PDF](https://autominhlinh.github.io/web-growth-guard/chrome/agency-en.pdf) |
-| Linux · Python 3.11+ | [Install from PyPI](https://pypi.org/project/web-growth-guard/) · [Run six examples](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/agent-workflows.md#run-the-six-cases) |
-| SEO regression tests | [Marketplace action](https://github.com/marketplace/actions/web-growth-guard-snapshot-gate) · [Catch noindex in WordPress](https://autominhlinh.github.io/web-growth-guard/noindex-github-actions/) · [Check a Next.js canonical](https://autominhlinh.github.io/web-growth-guard/canonical-github-actions/) · [Test hreflang return links](https://autominhlinh.github.io/web-growth-guard/hreflang-github-actions/) |
-| GitHub Actions | [Check a pull request](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/manifest-and-ci.md) · [View CI runs](https://github.com/autominhlinh/web-growth-guard/actions/workflows/tests.yml) |
-| Local MCP preview | [Run the isolated container](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/container.md) · [Reproduce a missing language link](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/mcp-return-link.md) |
-| Multilingual releases | [Read the internal pilot](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/multilingual-pilot.md) · [Free bilingual check and PDF](https://autominhlinh.github.io/web-growth-guard/review/) |
+### [AI Change Guard](https://github.com/autominhlinh/ai-change-guard) · Someone edited the same file after the agent
 
-### Field guides
+You want the old checkout route back. You also want to keep a later tax edit. [Try selective recovery](https://autominhlinh.github.io/ai-change-guard/) and inspect a separate copy before touching the original.
 
-- [Fix a missing hreflang return link](https://autominhlinh.github.io/web-growth-guard/hreflang/) when two translations stop pointing to each other.
-- [Resolve conflicting canonical tags](https://autominhlinh.github.io/web-growth-guard/canonical/) when a plugin and a theme disagree.
-- [Trace an unexpected noindex](https://autominhlinh.github.io/web-growth-guard/noindex/) after a staging build.
+[Learn with Keep or Undo?](https://autominhlinh.github.io/ai-change-guard/learn/) · [Practice a session handoff](https://autominhlinh.github.io/ai-change-guard/continue/) · [Agent setup](https://github.com/autominhlinh/ai-change-guard/blob/main/AGENTS-GUIDE.md)
 
-## [Telegram Link Toolkit](https://github.com/autominhlinh/telegram-link-toolkit)
+### [Web Growth Guard](https://github.com/autominhlinh/web-growth-guard) · The translation points to the wrong page
 
-Turn a public handle, post, bot start label or share URL into a QR code offline. Check the destination on a phone before printing.
+A template update can leave a translated page looking fine while its canonical points elsewhere. [Compare two HTML exports](https://autominhlinh.github.io/web-growth-guard/check/) or [replay a Next.js example](https://autominhlinh.github.io/web-growth-guard/canonical-github-actions/).
 
-**[Download the toolkit](https://github.com/autominhlinh/telegram-link-toolkit/archive/refs/heads/main.zip)** · [Hướng dẫn tiếng Việt](https://github.com/autominhlinh/telegram-link-toolkit/blob/main/README.vi.md)
+[VS Code](https://github.com/autominhlinh/web-growth-guard-vscode) · [GitHub Action](https://github.com/autominhlinh/web-growth-guard-action) · [Sample sites](https://github.com/autominhlinh/web-growth-guard-examples) · [Hướng dẫn tiếng Việt](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/quickstart-vi.md)
 
-I also work on [TgramLink](https://tgramlink.com/), a multilingual directory for discovering Telegram communities. The toolkit works independently.
+## Also on my workbench
 
-### Found a surprising result?
+[Telegram Link Toolkit](https://github.com/autominhlinh/telegram-link-toolkit) builds public links and printable QR codes offline. [Hướng dẫn tiếng Việt](https://github.com/autominhlinh/telegram-link-toolkit/blob/main/README.vi.md). I also work on [TgramLink](https://tgramlink.com/), a multilingual directory of Telegram communities.
 
-[Share a small reproduction](https://github.com/autominhlinh/web-growth-guard/issues/1) with the version, expected behavior and what happened. Use fictional examples and leave out real invitations, private URLs and customer data.
+If a check gets something wrong, open an issue in that project with the version, a fictional example and the result you expected. Please keep real carts, private links and session files off GitHub.
