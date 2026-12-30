@@ -1,27 +1,23 @@
 # AutoMinhLinh
 
-I build open-source tools for people who ship websites with coding agents. Three small changes can be surprisingly easy to miss.
+I run websites and maintain a few tools for the checks I want before shipping a change.
 
-### [CartParity](https://github.com/autominhlinh/cartparity) · The total still says $13
+### [Web Growth Guard](https://github.com/autominhlinh/web-growth-guard)
 
-A shopping agent adds a $5 fee and applies a $5 discount. The total looks right. [Compare the two quotes](https://autominhlinh.github.io/cartparity/) and choose **Hidden by a discount** to see what changed.
+The Vietnamese page reads perfectly. Its canonical link points to the English page. [Find the two broken tags](https://autominhlinh.github.io/web-growth-guard/check/) in a sample export.
 
-[Practice in a fictional store](https://autominhlinh.github.io/cartparity/storefront.html) · [Test an agent locally](https://github.com/autominhlinh/cartparity/blob/main/STORE.md)
+### [AI Change Guard](https://github.com/autominhlinh/ai-change-guard)
 
-### [AI Change Guard](https://github.com/autominhlinh/ai-change-guard) · Someone edited the same file after the agent
+An agent changed the checkout route. Someone fixed the tax rate in the same file afterwards. [Undo just the route in a preview](https://autominhlinh.github.io/ai-change-guard/). For your own files, save a checkpoint before the edit.
 
-You want the old checkout route back. You also want to keep a later tax edit. [Try selective recovery](https://autominhlinh.github.io/ai-change-guard/) and inspect a separate copy before touching the original.
+### [CartParity](https://github.com/autominhlinh/cartparity)
 
-[Learn with Keep or Undo?](https://autominhlinh.github.io/ai-change-guard/learn/) · [Practice a session handoff](https://autominhlinh.github.io/ai-change-guard/continue/) · [Agent setup](https://github.com/autominhlinh/ai-change-guard/blob/main/AGENTS-GUIDE.md)
+Shipping became free. The discount shrank by $5. The buyer still owes $95. [Check which fix worked](https://autominhlinh.github.io/cartparity/kit.html).
 
-### [Web Growth Guard](https://github.com/autominhlinh/web-growth-guard) · The translation points to the wrong page
+## A question I keep asking
 
-A template update can leave a translated page looking fine while its canonical points elsewhere. [Compare two HTML exports](https://autominhlinh.github.io/web-growth-guard/check/) or [replay a Next.js example](https://autominhlinh.github.io/web-growth-guard/canonical-github-actions/).
+Would I add a dependency for this? For one cart with a fixed format, I would keep a short assertion on shipping and discount. When a second system reports the same order differently, I want to know which parts I can still compare. [See the comparison](https://github.com/autominhlinh/cartparity/blob/main/BENCHMARK.md).
 
-[VS Code](https://github.com/autominhlinh/web-growth-guard-vscode) · [GitHub Action](https://github.com/autominhlinh/web-growth-guard-action) · [Sample sites](https://github.com/autominhlinh/web-growth-guard-examples) · [Hướng dẫn tiếng Việt](https://github.com/autominhlinh/web-growth-guard/blob/main/docs/quickstart-vi.md)
+I also maintain [Telegram Link Toolkit](https://github.com/autominhlinh/telegram-link-toolkit) for offline links and QR codes.
 
-## Also on my workbench
-
-[Telegram Link Toolkit](https://github.com/autominhlinh/telegram-link-toolkit) builds public links and printable QR codes offline. [Hướng dẫn tiếng Việt](https://github.com/autominhlinh/telegram-link-toolkit/blob/main/README.vi.md). I also work on [TgramLink](https://tgramlink.com/), a multilingual directory of Telegram communities.
-
-If a check gets something wrong, open an issue in that project with the version, a fictional example and the result you expected. Please keep real carts, private links and session files off GitHub.
+I use AI to help write code and documentation. I’m responsible for what I ship. If a check gets something wrong, a small fictional example and the expected result are useful. Please keep customer data, private code and session files out of public issues.
