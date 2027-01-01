@@ -1,23 +1,29 @@
-# AutoMinhLinh
+![AutoMinhLinh · Open-source tools for web teams](./portfolio.svg)
 
-I run websites and maintain a few tools for the checks I want before shipping a change.
+I run multilingual websites. I build tools for the changes that are easy to miss in review. A page goes missing from search, an agent undoes a teammate’s fix, or a discount disappears while the total stays the same.
 
-### [Web Growth Guard](https://github.com/autominhlinh/web-growth-guard)
+## Projects
 
-The Vietnamese page reads perfectly. Its canonical link points to the English page. [Find the two broken tags](https://autominhlinh.github.io/web-growth-guard/check/) in a sample export.
+### [Web Growth Guard](https://github.com/autominhlinh/web-growth-guard) · Search visibility
 
-### [AI Change Guard](https://github.com/autominhlinh/ai-change-guard)
+A Vietnamese page looks fine, but its canonical points to the English version and a `noindex` tag keeps it out of search. [Find both tags in the sample](https://autominhlinh.github.io/web-growth-guard/check/).
 
-An agent changed the checkout route. Someone fixed the tax rate in the same file afterwards. [Undo just the route in a preview](https://autominhlinh.github.io/ai-change-guard/). For your own files, save a checkpoint before the edit.
+### [AI Change Guard](https://github.com/autominhlinh/ai-change-guard) · Code recovery
 
-### [CartParity](https://github.com/autominhlinh/cartparity)
+[Undo just the checkout route](https://autominhlinh.github.io/ai-change-guard/) while keeping a better button label and a later tax fix. Working between sessions? [Try Safe Resume](https://autominhlinh.github.io/ai-change-guard/resume.html) or [preview two pi-rewind checkpoints](https://github.com/autominhlinh/ai-change-guard/blob/main/recovery/PI.md).
 
-Shipping became free. The discount shrank by $5. The buyer still owes $95. [Check which fix worked](https://autominhlinh.github.io/cartparity/kit.html).
+### [CartParity](https://github.com/autominhlinh/cartparity) · Checkout testing
 
-## A question I keep asking
+A $10 discount drops to $5. Shipping becomes free. The total is still $95. [Compare the receipts](https://autominhlinh.github.io/cartparity/kit.html) or [test a saved delivery choice with UCP and Shopware](https://github.com/autominhlinh/cartparity/tree/main/examples#did-the-shop-save-my-shipping-choice).
 
-Would I add a dependency for this? For one cart with a fixed format, I would keep a short assertion on shipping and discount. When a second system reports the same order differently, I want to know which parts I can still compare. [See the comparison](https://github.com/autominhlinh/cartparity/blob/main/BENCHMARK.md).
+### [Telegram Link Toolkit](https://github.com/autominhlinh/telegram-link-toolkit) · Links and QR codes
 
-I also maintain [Telegram Link Toolkit](https://github.com/autominhlinh/telegram-link-toolkit) for offline links and QR codes.
+Build a public post link, label a bot link or make a printable QR code offline. [Open the setup guide](https://github.com/autominhlinh/telegram-link-toolkit#try-it-offline) · [Tiếng Việt](https://github.com/autominhlinh/telegram-link-toolkit/blob/main/README.vi.md)
 
-I use AI to help write code and documentation. I’m responsible for what I ship. If a check gets something wrong, a small fictional example and the expected result are useful. Please keep customer data, private code and session files out of public issues.
+## Where to run a website check
+
+- **In your editor** · [Web Growth Guard for VS Code](https://github.com/autominhlinh/web-growth-guard-vscode) points to the line that blocks indexing.
+- **On a pull request** · [Snapshot Gate](https://github.com/autominhlinh/web-growth-guard-action) compares exported HTML with a baseline you reviewed.
+- **In a practice project** · [Web Growth Guard examples](https://github.com/autominhlinh/web-growth-guard-examples) let you break a translation link and see which check catches it.
+
+I use AI to help write code and documentation. I review what I ship. If a check gets something wrong, open an issue in that project with a small fictional example and the result you expected. Keep private code, customer details and session files out of public issues.
